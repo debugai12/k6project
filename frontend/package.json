@@ -1,0 +1,17 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "This is the frontend part of the User System App, built using React Native. It provides a user interface for users to log in, view posts, add new posts, and log out.",
+  "main": "App.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "expo": "^54.0.12",
+    "react": "^19.2.0",
+    "react-native": "^0.81.4"
+  }
+}
